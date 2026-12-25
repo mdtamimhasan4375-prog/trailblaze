@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing — TrailBlaze Adventures</title><meta name="description" content="Group discounts, private departures, deposit policy and gear rental prices.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="pricing">
+<div class="pagehead"><div class="wrap"><div class="eyebrow">Pricing</div><h1>Honest prices, no surprises</h1><p style="max-width:64ch;color:#e8f0dc">The price you see on a trip page is the price you pay — guides, gear, permits and listed meals included. Here is how discounts, deposits and rentals work.</p></div></div>
+<section class="block"><div class="wrap">
+<div class="grid g3">
+<article class="card pad"><span class="tag green">Groups save</span><h3>Group discounts</h3>
+<table class="plain"><tr><td>4–5 travellers</td><td><b>5% off</b></td></tr><tr><td>6–9 travellers</td><td><b>10% off</b></td></tr><tr><td>10+ travellers</td><td><b>15% off</b></td></tr></table>
+<p class="muted small">Applied automatically at checkout based on your group size.</p></article>
+<article class="card pad"><span class="tag ember">Your dates, your pace</span><h3>Private departures</h3>
+<p class="muted">Any adventure can run privately for your group alone: <b>৳6,000</b> supplement for 1-day trips, <b>৳12,000</b> for multi-day trips, plus the per-person price. Choose dates that suit you and set the pace with your guide.</p>
+<a class="btn sm green" href="contact.html?topic=private">Ask about a private trip</a></article>
+<article class="card pad"><span class="tag">Flexible</span><h3>Deposit &amp; balance</h3>
+<p class="muted">Pay <b>30% now</b> to secure your place, or the full amount if you prefer. The balance is due <b>7 days before departure</b> — we email a reminder with a payment link. Free date change up to 14 days before departure.</p>
+<a class="btn sm ghost" href="manage.html">Manage a booking</a></article>
+</div>
+
+<div class="sec-head" style="margin-top:48px"><div><div class="eyebrow">Try it</div><h2>Group price calculator</h2>
+<p class="muted">Pick a trip and group size to see your per-person price after the group discount.</p></div></div>
+<div class="formcard"><div class="grid g3">
+<div class="field"><label class="f" for="calcTrip">Adventure</label><select id="calcTrip"></select></div>
+<div class="field"><label class="f" for="calcSize">Group size</label><input id="calcSize" type="number" min="1" max="30" value="6"></div>
+<div class="field"><label class="f">Your price</label><div class="price" id="calcOut">—</div><div class="muted small" id="calcNote"></div></div>
+</div><a class="btn" id="calcBook" href="adventures.html">Book this adventure</a></div>
+
+<div class="sec-head" style="margin-top:48px"><div><div class="eyebrow">Gear rental</div><h2>Quality kit, fair prices</h2>
+<p class="muted">Add gear at checkout or rent at the meeting point. All kit is cleaned and checked after every trip.</p></div></div>
+<div class="card pad"><table class="plain"><thead><tr><th>Item</th><th>Per day</th><th>Notes</th></tr></thead><tbody id="gearTable"></tbody></table></div>
+
+<div class="sec-head" style="margin-top:48px"><div><div class="eyebrow">TrailPoints</div><h2>Loyalty that pays for trips</h2></div></div>
+<div class="grid g3">
+<article class="card pad"><h3>🥾 Explorer</h3><p class="muted">From your first booking. Earn <b>1 point per ৳100</b> spent, birthday trail mail and members-only departures.</p></article>
+<article class="card pad"><h3>⛰️ Trailblazer</h3><p class="muted">From 2,000 points. Earn <b>1.5 points per ৳100</b>, free gear rental on one trip a year, priority waitlists.</p></article>
+<article class="card pad"><h3>🏔️ Summit</h3><p class="muted">From 5,000 points. Earn <b>2 points per ৳100</b>, a free private-guide day each year and first access to new routes.</p></article>
+</div><p class="muted small" style="margin-top:14px">100 TrailPoints = ৳100 off a future booking. Points are added to your account when you book and shown on your dashboard.</p>
+</div></section>
+<script src="app.js"></script></body></html>

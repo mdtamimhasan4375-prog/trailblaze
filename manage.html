@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manage Booking — TrailBlaze Adventures</title><meta name="description" content="Look up, reschedule or cancel your TrailBlaze booking.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="manage">
+<div class="pagehead"><div class="wrap"><div class="eyebrow">Manage booking</div><h1>Your trip, your call</h1><p style="max-width:64ch;color:#e8f0dc">Enter your booking reference and email to view details, reschedule your departure or cancel with a clear refund calculation.</p></div></div>
+<section class="block"><div class="wrap" style="max-width:820px">
+<div class="formcard"><form id="lookupForm"><div class="grid g2">
+<div class="field"><label class="f" for="mRef">Booking reference</label><input id="mRef" style="text-transform:uppercase"></div>
+<div class="field"><label class="f" for="mEmail">Email used at booking</label><input id="mEmail" type="email"></div></div>
+<div class="err" id="mErr"></div><button class="btn" type="submit">Find my booking</button></form></div>
+<div id="manageResult" style="margin-top:22px"></div>
+</div></section>
+<script src="app.js"></script></body></html>

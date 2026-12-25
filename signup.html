@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create Account — TrailBlaze Adventures</title><meta name="description" content="Join TrailBlaze for faster booking, wishlist and TrailPoints rewards.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="signup">
+<div class="pagehead"><div class="wrap"><div class="eyebrow">TrailBlaze Adventures</div><h1>Create your account</h1><p style="max-width:64ch;color:#e8f0dc">Faster checkout, a wishlist that follows you, price-drop alerts and 500 TrailPoints on us.</p></div></div>
+<section class="block"><div class="wrap" style="max-width:560px"><div class="formcard"><form id="signupForm">
+<div class="field"><label class="f" for="sName">Full name</label><input id="sName" autocomplete="name"><div class="err" id="sNameErr"></div></div>
+<div class="grid g2"><div class="field"><label class="f" for="sEmail">Email</label><input id="sEmail" type="email" autocomplete="email"><div class="err" id="sEmailErr"></div></div>
+<div class="field"><label class="f" for="sPhone">Mobile (01XXXXXXXXX)</label><input id="sPhone" autocomplete="tel"><div class="err" id="sPhoneErr"></div></div></div>
+<div class="grid g2"><div class="field"><label class="f" for="sPw">Password (8+ characters)</label><input id="sPw" type="password" autocomplete="new-password"><div class="err" id="sPwErr"></div></div>
+<div class="field"><label class="f" for="sPw2">Confirm password</label><input id="sPw2" type="password" autocomplete="new-password"><div class="err" id="sPw2Err"></div></div></div>
+<div class="field"><label class="f" for="sQ">Security question (for password reset)</label><select id="sQ">
+<option value="">Choose a question…</option><option>What is your home district?</option><option>What was your first school?</option><option>What is your favourite river in Bangladesh?</option><option>What was the name of your childhood best friend?</option></select><div class="err" id="sQErr"></div></div>
+<div class="field"><label class="f" for="sA">Your answer</label><input id="sA"><div class="err" id="sAErr"></div></div>
+<label class="checkrow" style="margin:0 0 16px"><label><input type="checkbox" id="sTerms"> I agree to the booking terms and cancellation policy</label></label>
+<div class="err" id="sTermsErr"></div>
+<button class="btn" type="submit" style="width:100%">Create account</button>
+<p class="small muted" style="text-align:center">Already have an account? <a href="login.html"><b>Log in</b></a></p>
+</form></div></div></section>
+<script src="app.js"></script></body></html>

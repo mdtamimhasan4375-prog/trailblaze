@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset Password — TrailBlaze Adventures</title><meta name="description" content="Reset your TrailBlaze password with your security question.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛰️</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="forgot">
+<div class="pagehead"><div class="wrap"><div class="eyebrow">TrailBlaze Adventures</div><h1>Reset your password</h1><p style="max-width:64ch;color:#e8f0dc">Answer the security question you set at sign-up and choose a new password.</p></div></div>
+<section class="block"><div class="wrap" style="max-width:520px"><div class="formcard">
+<form id="forgotStep1"><div class="field"><label class="f" for="fEmail">Account email</label><input id="fEmail" type="email" autocomplete="email"><div class="err" id="fEmailErr"></div></div>
+<button class="btn" type="submit" style="width:100%">Continue</button></form>
+<form id="forgotStep2" style="display:none"><p class="muted" id="fQuestion"></p>
+<div class="field"><label class="f" for="fAnswer">Your answer</label><input id="fAnswer"><div class="err" id="fAnswerErr"></div></div>
+<div class="field"><label class="f" for="fNewPw">New password (8+ characters)</label><input id="fNewPw" type="password" autocomplete="new-password"><div class="err" id="fNewPwErr"></div></div>
+<div class="field"><label class="f" for="fNewPw2">Confirm new password</label><input id="fNewPw2" type="password" autocomplete="new-password"><div class="err" id="fNewPw2Err"></div></div>
+<button class="btn" type="submit" style="width:100%">Reset password</button></form>
+<p class="small muted" style="text-align:center">Remembered it? <a href="login.html"><b>Back to log in</b></a></p>
+</div></div></section>
+<script src="app.js"></script></body></html>
